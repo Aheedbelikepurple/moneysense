@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money Sense - Smart money, every day.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css?v=3">
+</head>
+<body>
+    <!-- Background Grid / Decorative Elements -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-grid-overlay"></div>
+
+    <!-- MAIN ONBOARDING CONTAINER (Split screen layout) -->
+    <div id="onboarding-container" class="app-container">
+        <!-- LEFT SIDEBAR: Brand & Features Showcases -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-small-img">
+                    <img src="logo.jpg?v=3" alt="Money Sense Logo">
+                </div>
+                <span class="brand-name">Money Sense</span>
+            </div>
+
+            <div class="sidebar-hero">
+                <h1 class="hero-title">Smart money, <span class="accent-text">every day.</span></h1>
+                <p class="hero-subtitle">
+                    No nonsense. No nuisance. Just a calm, intelligent way to manage everything money.
+                </p>
+            </div>
+
+            <!-- 2x3 Grid of Features -->
+            <div class="features-grid">
+                <!-- Smart Savings -->
+                <div class="feature-card" data-feature="savings">
+                    <div class="feature-icon-wrapper savings-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <circle cx="12" cy="12" r="6"></circle>
+                            <circle cx="12" cy="12" r="2"></circle>
+                        </svg>
+                    </div>
+                    <div class="feature-info">
+                        <h3>Smart Savings</h3>
+                        <p>Goal-based savings with automated tracking.</p>
+                    </div>
+                </div>
+
+                <!-- AI Coach - Finora -->
+                <div class="feature-card" data-feature="ai">
+                    <div class="feature-icon-wrapper ai-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                            <line x1="12" x2="12" y1="19" y2="22"></line>
+                        </svg>
+                    </div>
+                    <div class="feature-info">
+                        <h3>AI Coach — Finora</h3>
+                        <p>Your personal financial advisor, always on.</p>
+                    </div>
+                </div>
+
+                <!-- Daily Planning -->
+                <div class="feature-card" data-feature="planning">
+                    <div class="feature-icon-wrapper planning-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" x2="16" y1="2" y2="6"></line>
+                            <line x1="8" x2="8" y1="2" y2="6"></line>
+                            <line x1="3" x2="21" y1="10" y2="10"></line>
+                            <polyline points="9 16 11 18 15 14"></polyline>
+                        </svg>
+                    </div>
+                    <div class="feature-info">
+                        <h3>Daily Planning</h3>
+                        <p>Finance, health & tasks in one calm timeline.</p>
+                    </div>
+                </div>
+
+                <!-- Safe Sense -->
+                <div class="feature-card" data-feature="safe">
+                    <div class="feature-icon-wrapper safe-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <div class="feature-info">
+                        <h3>Safe Sense</h3>
+                        <p>Emergency fund protection that works for you.</p>
+                    </div>
+                </div>
+
+                <!-- Expense Insights -->
+                <div class="feature-card" data-feature="insights">
+                    <div class="feature-icon-wrapper insights-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" x2="18" y1="20" y2="10"></line>
+                            <line x1="12" x2="12" y1="20" y2="4"></line>
+                            <line x1="6" x2="6" y1="20" y2="14"></line>
+                        </svg>
+                    </div>
+                    <div class="feature-info">
+                        <h3>Expense Insights</h3>
+                        <p>Category breakdowns and monthly spending trends.</p>
+                    </div>
+                </div>
+
+                <!-- Sense Score -->
+                <div class="feature-card" data-feature="score">
+                    <div class="feature-icon-wrapper score-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                            <polyline points="16 7 22 7 22 13"></polyline>
+                        </svg>
+                    </div>
+                    <div class="feature-info">
+                        <h3>Sense Score</h3>
+                        <p>A single score that reflects your financial health.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Testimonial -->
+            <div class="sidebar-testimonial">
+                <p class="testimonial-quote">"Money Sense changed how I think about every rupee."</p>
+                <p class="testimonial-author">— Priya R., Mumbai</p>
+            </div>
+        </aside>
+
+        <!-- RIGHT PANEL: Onboarding wizard content -->
+        <main class="wizard-panel">
+            <!-- Step Navigation Indicators -->
+            <div class="step-indicators">
+                <div class="indicator active" id="ind-step-1">
+                    <span class="ind-number">1</span>
+                    <span class="ind-text">Welcome</span>
+                </div>
+                <div class="ind-line"></div>
+                <div class="indicator" id="ind-step-2">
+                    <span class="ind-number">2</span>
+                    <span class="ind-text">Features</span>
+                </div>
+                <div class="ind-line"></div>
+                <div class="indicator" id="ind-step-3">
+                    <span class="ind-number">3</span>
+                    <span class="ind-text">Account</span>
+                </div>
+            </div>
+
+            <!-- Wizard Workspace -->
+            <div class="wizard-workspace">
+                
+                <!-- STEP 1: Welcome -->
+                <div class="wizard-step-view active" id="step-1-view">
+                    <div class="welcome-badge">
+                        <div class="welcome-logo-badge-img">
+                            <img src="logo.jpg?v=3" alt="Money Sense Logo">
+                        </div>
+                    </div>
+                    <h2 class="step-title">Welcome</h2>
+                    <p class="step-subtitle">
+                        Your intelligent personal finance companion — built for disciplined, calm money management.
+                    </p>
+                    <button class="btn btn-primary" id="btn-welcome-next">
+                        Continue
+                        <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" x2="19" y1="12" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+                    <span class="step-footer-info">No credit card required. Free forever.</span>
+                </div>
+
+                <!-- STEP 2: Feature Preferences Selection -->
+                <div class="wizard-step-view" id="step-2-view">
+                    <h2 class="step-title">Personalize Your Sense</h2>
+                    <p class="step-subtitle">Select the tools you'd like to prioritize in your dashboard. You can modify these anytime.</p>
+                    
+                    <div class="feature-selector-grid">
+                        <label class="select-feature-card checked" for="chk-savings">
+                            <input type="checkbox" id="chk-savings" checked>
+                            <span class="custom-checkbox"></span>
+                            <div class="card-content">
+                                <div class="feature-icon-wrapper savings-icon" style="margin-bottom: 12px; width: 36px; height: 36px; border-radius: 8px;">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <circle cx="12" cy="12" r="6"></circle>
+                                        <circle cx="12" cy="12" r="2"></circle>
+                                    </svg>
+                                </div>
+                                <h4>Smart Savings</h4>
+                                <p>Auto-track & set micro-goals</p>
+                            </div>
+                        </label>
+
+                        <label class="select-feature-card checked" for="chk-ai">
+                            <input type="checkbox" id="chk-ai" checked>
+                            <span class="custom-checkbox"></span>
+                            <div class="card-content">
+                                <div class="feature-icon-wrapper ai-icon" style="margin-bottom: 12px; width: 36px; height: 36px; border-radius: 8px;">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                                        <line x1="12" x2="12" y1="19" y2="22"></line>
+                                    </svg>
+                                </div>
+                                <h4>AI Coach — Finora</h4>
+                                <p>Get 24/7 proactive suggestions</p>
+                            </div>
+                        </label>
+
+                        <label class="select-feature-card checked" for="chk-planning">
+                            <input type="checkbox" id="chk-planning" checked>
+                            <span class="custom-checkbox"></span>
+                            <div class="card-content">
+                                <div class="feature-icon-wrapper planning-icon" style="margin-bottom: 12px; width: 36px; height: 36px; border-radius: 8px;">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                        <line x1="16" x2="16" y1="2" y2="6"></line>
+                                        <line x1="8" x2="8" y1="2" y2="6"></line>
+                                        <line x1="3" x2="21" y1="10" y2="10"></line>
+                                        <polyline points="9 16 11 18 15 14"></polyline>
+                                    </svg>
+                                </div>
+                                <h4>Daily Planning</h4>
+                                <p>Timelines for bills & budget tasks</p>
+                            </div>
+                        </label>
+
+                        <label class="select-feature-card checked" for="chk-safe">
+                            <input type="checkbox" id="chk-safe" checked>
+                            <span class="custom-checkbox"></span>
+                            <div class="card-content">
+                                <div class="feature-icon-wrapper safe-icon" style="margin-bottom: 12px; width: 36px; height: 36px; border-radius: 8px;">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                    </svg>
+                                </div>
+                                <h4>Safe Sense</h4>
+                                <p>Guard against unexpected expenses</p>
+                            </div>
+                        </label>
+
+                        <label class="select-feature-card checked" for="chk-insights">
+                            <input type="checkbox" id="chk-insights" checked>
+                            <span class="custom-checkbox"></span>
+                            <div class="card-content">
+                                <div class="feature-icon-wrapper insights-icon" style="margin-bottom: 12px; width: 36px; height: 36px; border-radius: 8px;">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <line x1="18" x2="18" y1="20" y2="10"></line>
+                                        <line x1="12" x2="12" y1="20" y2="4"></line>
+                                        <line x1="6" x2="6" y1="20" y2="14"></line>
+                                    </svg>
+                                </div>
+                                <h4>Expense Insights</h4>
+                                <p>Monthly habits breakdown</p>
+                            </div>
+                        </label>
+
+                        <label class="select-feature-card checked" for="chk-score">
+                            <input type="checkbox" id="chk-score" checked>
+                            <span class="custom-checkbox"></span>
+                            <div class="card-content">
+                                <div class="feature-icon-wrapper score-icon" style="margin-bottom: 12px; width: 36px; height: 36px; border-radius: 8px;">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                                        <polyline points="16 7 22 7 22 13"></polyline>
+                                    </svg>
+                                </div>
+                                <h4>Sense Score</h4>
+                                <p>Comprehensive wellness tracking</p>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="wizard-actions">
+                        <button class="btn btn-secondary" id="btn-features-back">Back</button>
+                        <button class="btn btn-primary" id="btn-features-next">
+                            Continue
+                            <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" x2="19" y1="12" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STEP 3: Account Sign Up -->
+                <div class="wizard-step-view" id="step-3-view">
+                    <h2 class="step-title">Create Account</h2>
+                    <p class="step-subtitle">Secure your financial workspace with a private account.</p>
+                    
+                    <form id="signup-form" novalidate>
+                        <div class="form-group">
+                            <label for="reg-name">Full Name</label>
+                            <div class="input-wrapper">
+                                <input type="text" id="reg-name" placeholder="example name" required>
+                                <span class="focus-border"></span>
+                            </div>
+                            <span class="validation-msg" id="name-error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reg-email">Email Address</label>
+                            <div class="input-wrapper">
+                                <input type="email" id="reg-email" placeholder="example email" required>
+                                <span class="focus-border"></span>
+                            </div>
+                            <span class="validation-msg" id="email-error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reg-password">Password</label>
+                            <div class="input-wrapper">
+                                <input type="password" id="reg-password" placeholder="••••••••" required>
+                                <span class="focus-border"></span>
+                            </div>
+                            <span class="validation-msg" id="password-error"></span>
+                        </div>
+
+                        <div class="form-terms">
+                            <label class="terms-label" for="terms-checkbox">
+                                <input type="checkbox" id="terms-checkbox" checked>
+                                <span class="custom-checkbox small"></span>
+                                <span class="terms-text">I agree to the Terms of Service & Privacy Policy.</span>
+                            </label>
+                        </div>
+
+                        <div class="wizard-actions">
+                            <button type="button" class="btn btn-secondary" id="btn-account-back">Back</button>
+                            <button type="submit" class="btn btn-primary" id="btn-account-submit">
+                                Create Workspace
+                                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" x2="19" y1="12" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- POST-ONBOARDING REDESIGNED INTERACTIVE DASHBOARD (Hidden Initially) -->
+    <div id="dashboard-container" class="dashboard-wrapper-v2" style="display: none;">
+        
+        <!-- SIDEBAR NAVIGATION PANEL (LEFT) -->
+        <aside class="dash-sidebar">
+            <div class="dash-sidebar-brand">
+                <div class="logo-small-img">
+                    <img src="logo.jpg?v=3" alt="Money Sense Logo">
+                </div>
+                <div>
+                    <span class="brand-name">Money Sense</span>
+                    <span class="brand-sub">Personal Finance</span>
+                </div>
+            </div>
+
+            <div class="dash-nav-section">
+                <span class="dash-nav-label">Navigation</span>
+                <nav class="dash-nav-list">
+                    <!-- Home link -->
+                    <button class="nav-item active" id="nav-home">
+                        <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                        <span>Home</span>
+                    </button>
+                    <!-- Insights link -->
+                    <button class="nav-item" id="nav-insights">
+                        <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" x2="18" y1="20" y2="10"></line>
+                            <line x1="12" x2="12" y1="20" y2="4"></line>
+                            <line x1="6" x2="6" y1="20" y2="14"></line>
+                        </svg>
+                        <span>Insights</span>
+                    </button>
+                    <!-- Finora AI link -->
+                    <button class="nav-item" id="nav-ai">
+                        <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                            <line x1="12" x2="12" y1="19" y2="22"></line>
+                        </svg>
+                        <span>Finora AI</span>
+                    </button>
+                    <!-- Daily link -->
+                    <button class="nav-item" id="nav-daily">
+                        <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" x2="16" y1="2" y2="6"></line>
+                            <line x1="8" x2="8" y1="2" y2="6"></line>
+                            <line x1="3" x2="21" y1="10" y2="10"></line>
+                            <polyline points="9 16 11 18 15 14"></polyline>
+                        </svg>
+                        <span>Daily</span>
+                    </button>
+                    <!-- Safe Sense link -->
+                    <button class="nav-item" id="nav-safe">
+                        <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                        <span>Safe Sense</span>
+                    </button>
+                    <!-- Savings link -->
+                    <button class="nav-item" id="nav-savings">
+                        <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <circle cx="12" cy="12" r="6"></circle>
+                            <circle cx="12" cy="12" r="2"></circle>
+                        </svg>
+                        <span>Savings</span>
+                    </button>
+                    <!-- Settings link -->
+                    <button class="nav-item" id="nav-settings">
+                        <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                        </svg>
+                        <span>Settings</span>
+                    </button>
+                </nav>
+            </div>
+
+            <!-- Profile Info Footer -->
+            <div class="dash-sidebar-footer">
+                <div class="sidebar-avatar">AH</div>
+                <div class="sidebar-user-details">
+                    <span class="user-name" id="sidebar-profile-name">Aheed</span>
+                    <span class="user-plan">Pro Plan</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN WORKSPACE CONTENT AREA (RIGHT) -->
+        <div class="dash-main-workspace">
+            <!-- Header bar -->
+            <header class="dash-workspace-header">
+                <div class="header-greeting-area">
+                    <span class="header-date" id="dash-header-date">FRIDAY, 19 JUNE 2026</span>
+                    <h1 class="header-greeting" id="dash-greeting-text">Good morning, Aheed</h1>
+                </div>
+                <div class="header-action-area">
+                    <button class="btn-ask-muni" id="btn-header-ask-muni">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                            <line x1="12" x2="12" y1="19" y2="22"></line>
+                        </svg>
+                        Ask Finora
+                    </button>
+                    <div class="header-avatar" id="header-avatar-initials">AH</div>
+                </div>
+            </header>
+
+            <!-- WORKSPACE SECTIONS CONTAINER -->
+            <div class="workspace-views-container">
+                
+                <!-- VIEW 1: HOME OVERVIEW (DEFAULT GRID) -->
+                <div class="workspace-view active" id="view-home">
+                    <div class="dashboard-grid-layout">
+                        
+                        <!-- Left Big Cards Area -->
+                        <div class="grid-left-column">
+                            
+                            <!-- Available Balance Card -->
+                            <section class="dash-card-v2 balance-card">
+                                <div class="balance-card-pattern">
+                                    <svg viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M-20 180C40 140 120 190 200 130C280 70 320 120 420 50" stroke="rgba(6, 182, 212, 0.05)" stroke-width="3" stroke-linecap="round"/>
+                                        <path d="M-20 220C50 160 150 210 230 140C310 70 330 140 440 60" stroke="rgba(6, 182, 212, 0.03)" stroke-width="2" stroke-linecap="round"/>
+                                        <circle cx="340" cy="60" r="80" stroke="rgba(6, 182, 212, 0.04)" stroke-width="1.5"/>
+                                        <circle cx="340" cy="60" r="50" stroke="rgba(6, 182, 212, 0.02)" stroke-width="1"/>
+                                    </svg>
+                                </div>
+                                <div class="balance-card-body">
+                                    <div class="balance-main">
+                                        <span class="balance-label">Available Balance</span>
+                                        <h2 class="balance-value">₹48,500</h2>
+                                        
+                                        <div class="balance-goal-bar">
+                                            <div class="goal-bar-header">
+                                                <span>Monthly savings goal</span>
+                                                <span class="goal-percentage">18%</span>
+                                            </div>
+                                            <div class="goal-progress-bg">
+                                                <div class="goal-progress-fill" style="width: 18%;"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="balance-stats">
+                                        <div class="stat-group">
+                                            <span class="stat-label">Income</span>
+                                            <span class="stat-val income-color">₹55k</span>
+                                        </div>
+                                        <div class="stat-group">
+                                            <span class="stat-label">Expenses</span>
+                                            <span class="stat-val">₹20k</span>
+                                        </div>
+                                        <div class="stat-group">
+                                            <span class="stat-label">Saved</span>
+                                            <span class="stat-val saved-color">₹10k</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <!-- Recent Transactions -->
+                            <section class="dash-card-v2 transactions-card">
+                                <div class="card-header-v2">
+                                    <h3>Recent Transactions</h3>
+                                    <a href="#" class="header-link" id="link-view-all-tx">View all &gt;</a>
+                                </div>
+                                <div class="transactions-list">
+                                    <!-- Salary Credit -->
+                                    <div class="tx-item">
+                                        <div class="tx-left">
+                                            <div class="tx-icon salary-badge">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0eb49c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                                    <path d="M16 8h6v8h-6z"></path>
+                                                    <circle cx="19" cy="12" r="1"></circle>
+                                                </svg>
+                                            </div>
+                                            <div class="tx-details">
+                                                <span class="tx-title">Salary Credit</span>
+                                                <span class="tx-category">Salary</span>
+                                            </div>
+                                        </div>
+                                        <div class="tx-right">
+                                            <span class="tx-date">Jun 11</span>
+                                            <span class="tx-amount credit-color" style="display: inline-flex; align-items: center; gap: 4px;">
+                                                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                                    <polyline points="7 7 17 7 17 17"></polyline>
+                                                </svg>
+                                                ₹55,000
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <!-- House Rent -->
+                                    <div class="tx-item">
+                                        <div class="tx-left">
+                                            <div class="tx-icon rent-badge">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                                    <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                                                </svg>
+                                            </div>
+                                            <div class="tx-details">
+                                                <span class="tx-title">House Rent</span>
+                                                <span class="tx-category">Rent</span>
+                                            </div>
+                                        </div>
+                                        <div class="tx-right">
+                                            <span class="tx-date">Jun 11</span>
+                                            <span class="tx-amount" style="display: inline-flex; align-items: center; gap: 4px;">
+                                                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                                    <polyline points="17 17 17 7 7 7"></polyline>
+                                                </svg>
+                                                ₹12,000
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <!-- Swiggy Order -->
+                                    <div class="tx-item">
+                                        <div class="tx-left">
+                                            <div class="tx-icon food-badge">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                                    <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                                                    <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                                                    <line x1="6" y1="2" x2="6" y2="4"></line>
+                                                    <line x1="10" y1="2" x2="10" y2="4"></line>
+                                                    <line x1="14" y1="2" x2="14" y2="4"></line>
+                                                </svg>
+                                            </div>
+                                            <div class="tx-details">
+                                                <span class="tx-title">Swiggy Order</span>
+                                                <span class="tx-category">Food</span>
+                                            </div>
+                                        </div>
+                                        <div class="tx-right">
+                                            <span class="tx-date">Jun 11</span>
+                                            <span class="tx-amount" style="display: inline-flex; align-items: center; gap: 4px;">
+                                                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                                    <polyline points="17 17 17 7 7 7"></polyline>
+                                                </svg>
+                                                ₹650
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+
+                        </div>
+
+                        <!-- Right Sidebar Column Cards -->
+                        <div class="grid-right-column">
+                            
+                            <!-- Sense Score Card -->
+                            <section class="dash-card-v2 score-card" id="home-card-score">
+                                <span class="score-label-top">Sense Score</span>
+                                <div class="score-numerical">
+                                    <span class="score-big" id="home-score-number">82</span>
+                                    <span class="score-max">/100</span>
+                                </div>
+                                <div class="score-bar-segments">
+                                    <span class="segment filled"></span>
+                                    <span class="segment filled"></span>
+                                    <span class="segment filled"></span>
+                                    <span class="segment filled"></span>
+                                    <span class="segment"></span>
+                                    <span class="segment"></span>
+                                </div>
+                                <span class="score-evaluation">Excellent &mdash; top 15% of users</span>
+                            </section>
+
+                            <!-- Vertical Shortcuts -->
+                            <div class="shortcuts-vertical-stack">
+                                <!-- Smart Savings -->
+                                <button class="shortcut-item-card" id="shortcut-savings">
+                                    <div class="shortcut-left">
+                                        <div class="shortcut-icon-badge savings-badge">
+                                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0eb49c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                                <circle cx="12" cy="12" r="10"></circle>
+                                                <circle cx="12" cy="12" r="6"></circle>
+                                                <circle cx="12" cy="12" r="2"></circle>
+                                            </svg>
+                                        </div>
+                                        <div class="shortcut-text">
+                                            <h4>Smart Savings</h4>
+                                            <span>₹10,000 / mo</span>
+                                        </div>
+                                    </div>
+                                    <svg class="shortcut-arrow-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="9 18 15 12 9 6"></polyline>
+                                    </svg>
+                                </button>
+                                
+                                <!-- Safe Sense -->
+                                <button class="shortcut-item-card" id="shortcut-safe">
+                                    <div class="shortcut-left">
+                                        <div class="shortcut-icon-badge safe-badge">
+                                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="shortcut-text">
+                                            <h4>Safe Sense</h4>
+                                            <span>Protected - ₹35,000</span>
+                                        </div>
+                                    </div>
+                                    <svg class="shortcut-arrow-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="9 18 15 12 9 6"></polyline>
+                                    </svg>
+                                </button>
+                                
+                                <!-- Insights -->
+                                <button class="shortcut-item-card" id="shortcut-insights">
+                                    <div class="shortcut-left">
+                                        <div class="shortcut-icon-badge insights-badge">
+                                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                                            </svg>
+                                        </div>
+                                        <div class="shortcut-text">
+                                            <h4>Insights</h4>
+                                            <span>37% of income spent</span>
+                                        </div>
+                                    </div>
+                                    <svg class="shortcut-arrow-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="9 18 15 12 9 6"></polyline>
+                                    </svg>
+                                </button>
+                            </div>
+
+                            <!-- Month Overview Card -->
+                            <section class="dash-card-v2 overview-card-mini">
+                                <span class="overview-label-top">Month Overview</span>
+                                <div class="overview-visual-chart">
+                                    <div class="chart-progress-circle">
+                                        <!-- Styled inline radial CSS border visual representation -->
+                                        <div class="circle-inner-value">37%</div>
+                                    </div>
+                                    <div class="chart-details">
+                                        <div class="chart-legend"><span class="dot spent"></span> Spent</div>
+                                        <div class="chart-legend"><span class="dot saved"></span> Saved</div>
+                                    </div>
+                                </div>
+                            </section>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- VIEW 2: DETAILED INSIGHTS (Expense Insights module - Replit Replica) -->
+                <div class="workspace-view" id="view-insights">
+                    <div class="insights-page-layout">
+                        
+                        <!-- Title Section -->
+                        <div class="insights-title-section">
+                            <span class="insights-date-subtitle">JUNE 2026</span>
+                            <h1 class="insights-title-v2">Expense Insights</h1>
+                        </div>
+
+                        <!-- Total Spent Card -->
+                        <div class="total-spent-card-v2">
+                            <div class="blur-accent-light"></div>
+                            <span class="spent-label-top">Total Spent</span>
+                            <h2 class="spent-big-value">₹26,500</h2>
+                            
+                            <div class="spent-progress-bar-group">
+                                <div class="spent-progress-bg-v2">
+                                    <div class="spent-progress-fill-v2" id="insights-spent-progress-fill" style="width: 48%;"></div>
+                                </div>
+                                <span class="spent-percentage-label">48% of income</span>
+                            </div>
+                        </div>
+
+                        <!-- Category Breakdown Section -->
+                        <div class="category-breakdown-section">
+                            <span class="section-label-top">Category Breakdown</span>
+                            <div class="category-breakdown-list">
+                                <!-- Rent -->
+                                <div class="category-item-v2">
+                                    <div class="category-item-header">
+                                        <div class="category-item-left">
+                                            <span class="category-icon-v2">🏠</span>
+                                            <span class="category-name-v2">Rent</span>
+                                        </div>
+                                        <div class="category-item-right">
+                                            <span class="category-amount-v2">₹12,000</span>
+                                            <span class="category-percentage-v2">45%</span>
+                                        </div>
+                                    </div>
+                                    <div class="category-bar-bg-v2">
+                                        <div class="category-bar-fill-v2 bg-rent-v2" style="width: 45%;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Food & Dining -->
+                                <div class="category-item-v2">
+                                    <div class="category-item-header">
+                                        <div class="category-item-left">
+                                            <span class="category-icon-v2">🍕</span>
+                                            <span class="category-name-v2">Food & Dining</span>
+                                        </div>
+                                        <div class="category-item-right">
+                                            <span class="category-amount-v2">₹6,500</span>
+                                            <span class="category-percentage-v2">25%</span>
+                                        </div>
+                                    </div>
+                                    <div class="category-bar-bg-v2">
+                                        <div class="category-bar-fill-v2 bg-food-v2" style="width: 25%;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Entertainment -->
+                                <div class="category-item-v2">
+                                    <div class="category-item-header">
+                                        <div class="category-item-left">
+                                            <span class="category-icon-v2">🎬</span>
+                                            <span class="category-name-v2">Entertainment</span>
+                                        </div>
+                                        <div class="category-item-right">
+                                            <span class="category-amount-v2">₹3,500</span>
+                                            <span class="category-percentage-v2">13%</span>
+                                        </div>
+                                    </div>
+                                    <div class="category-bar-bg-v2">
+                                        <div class="category-bar-fill-v2 bg-fun-v2" style="width: 13%;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Transport -->
+                                <div class="category-item-v2">
+                                    <div class="category-item-header">
+                                        <div class="category-item-left">
+                                            <span class="category-icon-v2">🚗</span>
+                                            <span class="category-name-v2">Transport</span>
+                                        </div>
+                                        <div class="category-item-right">
+                                            <span class="category-amount-v2">₹2,500</span>
+                                            <span class="category-percentage-v2">9%</span>
+                                        </div>
+                                    </div>
+                                    <div class="category-bar-bg-v2">
+                                        <div class="category-bar-fill-v2 bg-safe-v2" style="width: 9%;"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Utilities -->
+                                <div class="category-item-v2">
+                                    <div class="category-item-header">
+                                        <div class="category-item-left">
+                                            <span class="category-icon-v2">⚡</span>
+                                            <span class="category-name-v2">Utilities</span>
+                                        </div>
+                                        <div class="category-item-right">
+                                            <span class="category-amount-v2">₹2,000</span>
+                                            <span class="category-percentage-v2">8%</span>
+                                        </div>
+                                    </div>
+                                    <div class="category-bar-bg-v2">
+                                        <div class="category-bar-fill-v2 bg-utilities-v2" style="width: 8%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Monthly Trend Section -->
+                        <div class="monthly-trend-section-v2">
+                            <span class="section-label-top">Monthly Trend</span>
+                            <div class="trend-chart-card-v2">
+                                <div class="trend-bars-wrapper-v2">
+                                    <!-- Feb Bar -->
+                                    <div class="trend-bar-column-v2">
+                                        <div class="trend-bar-container-v2">
+                                            <div class="trend-bar-tooltip-v2">₹22k</div>
+                                            <div class="trend-bar-fill-v2 bg-trend-default-v2" style="height: 78.5%;"></div>
+                                        </div>
+                                        <span class="trend-month-label-v2">Feb</span>
+                                    </div>
+
+                                    <!-- Mar Bar -->
+                                    <div class="trend-bar-column-v2">
+                                        <div class="trend-bar-container-v2">
+                                            <div class="trend-bar-tooltip-v2">₹24.5k</div>
+                                            <div class="trend-bar-fill-v2 bg-trend-default-v2" style="height: 87.5%;"></div>
+                                        </div>
+                                        <span class="trend-month-label-v2">Mar</span>
+                                    </div>
+
+                                    <!-- Apr Bar -->
+                                    <div class="trend-bar-column-v2">
+                                        <div class="trend-bar-container-v2">
+                                            <div class="trend-bar-tooltip-v2">₹28k</div>
+                                            <div class="trend-bar-fill-v2 bg-trend-default-v2" style="height: 100%;"></div>
+                                        </div>
+                                        <span class="trend-month-label-v2">Apr</span>
+                                    </div>
+
+                                    <!-- May Bar -->
+                                    <div class="trend-bar-column-v2">
+                                        <div class="trend-bar-container-v2">
+                                            <div class="trend-bar-tooltip-v2">₹23k</div>
+                                            <div class="trend-bar-fill-v2 bg-trend-default-v2" style="height: 82.1%;"></div>
+                                        </div>
+                                        <span class="trend-month-label-v2">May</span>
+                                    </div>
+
+                                    <!-- Jun Bar -->
+                                    <div class="trend-bar-column-v2">
+                                        <div class="trend-bar-container-v2">
+                                            <div class="trend-bar-tooltip-v2">₹26.5k</div>
+                                            <div class="trend-bar-fill-v2 bg-trend-active-v2" style="height: 94.6%;"></div>
+                                        </div>
+                                        <span class="trend-month-label-v2 active-month-label-v2">Jun</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- VIEW 3: FINORA AI COACH CHAT -->
+                <div class="workspace-view" id="view-ai">
+                    <section class="dash-card-v2 chat-card-v2">
+                        <div class="chat-header">
+                            <div class="bot-info">
+                                <div class="bot-avatar">
+                                    <span class="bot-avatar-letter">🤖</span>
+                                    <div class="active-pulse"></div>
+                                </div>
+                                <div>
+                                    <h2>AI Coach — Finora</h2>
+                                    <span class="bot-status">Calm financial guidance, always active</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Chat Message Area -->
+                        <div class="chat-message-area" id="chat-box">
+                            <div class="message bot">
+                                <div class="message-content">
+                                    Hello <span class="user-placeholder-name">example name</span>! I'm Finora, your personal financial advisor. I've analyzed your onboarding settings.
+                                    <br><br>
+                                    Based on your selection, I recommend setting up a small recurring emergency buffer. What's on your mind today?
+                                </div>
+                                <span class="message-time">Just now</span>
+                            </div>
+                        </div>
+
+                        <!-- Quick Suggestions -->
+                        <div class="chat-suggestions">
+                            <button class="suggestion-tag" data-prompt="Analyze my subscription costs">🛍️ Subscriptions analysis</button>
+                            <button class="suggestion-tag" data-prompt="How can I improve my Sense Score?">📈 Improve Sense Score</button>
+                            <button class="suggestion-tag" data-prompt="Create an emergency fund plan">🛡️ Emergency fund plan</button>
+                        </div>
+
+                        <!-- Chat Input -->
+                        <form class="chat-input-form" id="chat-input-form">
+                            <input type="text" id="chat-user-message" placeholder="Ask Finora a question (e.g. How to save more)..." autocomplete="off" required>
+                            <button type="submit" class="chat-send-btn" title="Send Message">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="22" x2="11" y1="2" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                        </form>
+                    </section>
+                </div>
+
+                <!-- VIEW 4: DAILY TIMELINE TASK CHECKLIST -->
+                <div class="workspace-view" id="view-daily">
+                    <section class="dash-card-v2 full-width-card">
+                        <div class="card-header-with-actions">
+                            <div class="card-title-group">
+                                <span class="card-icon planning-color">📅</span>
+                                <h2>Daily Planning</h2>
+                            </div>
+                            <button class="btn-card-action" id="btn-add-daily-task">+ New Task</button>
+                        </div>
+                        
+                        <!-- Inline daily task form -->
+                        <form class="add-goal-form" id="add-daily-task-form" style="display: none; max-width: 500px; margin: 0 auto 20px;">
+                            <input type="text" id="new-task-title" placeholder="Task Name (e.g. 🧾 Pay rent)" required>
+                            <div class="dual-inputs">
+                                <input type="text" id="new-task-time" placeholder="Time (e.g. 10:00 AM)" required>
+                            </div>
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-secondary btn-small" id="btn-cancel-task">Cancel</button>
+                                <button type="submit" class="btn btn-primary btn-small">Add</button>
+                            </div>
+                        </form>
+                        
+                        <p class="timeline-summary" style="font-size: 0.95rem; margin-bottom: 20px;">Your financial tasks for today:</p>
+                        <div class="timeline-list" id="daily-timeline-list" style="max-width: 600px; margin: 0 auto;">
+                            <label class="timeline-item">
+                                <input type="checkbox" class="task-checkbox" checked>
+                                <span class="custom-checkbox small"></span>
+                                <div class="task-detail">
+                                    <span class="task-time">09:00 AM</span>
+                                    <span class="task-title">Review weekly grocery spend</span>
+                                </div>
+                            </label>
+                            <label class="timeline-item">
+                                <input type="checkbox" class="task-checkbox">
+                                <span class="custom-checkbox small"></span>
+                                <div class="task-detail">
+                                    <span class="task-time">12:30 PM</span>
+                                    <span class="task-title">Transfer ₹2,000 emergency buffer</span>
+                                </div>
+                            </label>
+                            <label class="timeline-item">
+                                <input type="checkbox" class="task-checkbox">
+                                <span class="custom-checkbox small"></span>
+                                <div class="task-detail">
+                                    <span class="task-time">05:00 PM</span>
+                                    <span class="task-title">Audit monthly video streaming subscriptions</span>
+                                </div>
+                            </label>
+                        </div>
+                    </section>
+                </div>
+
+    <!-- VIEW 5: SAFE SENSE EMERGENCY BUFFER -->
+    <div class="workspace-view" id="view-safe">
+        <div class="safe-sense-layout">
+            
+            <!-- Header Group -->
+            <div class="safe-header-group">
+                <div class="safe-header-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        <polyline points="9 11 11 13 15 9"></polyline>
+                    </svg>
+                </div>
+                <div class="safe-header-text">
+                    <h2>Safe Sense</h2>
+                    <p>Emergency protection</p>
+                </div>
+            </div>
+
+            <!-- Main Emergency Fund Card -->
+            <div class="safe-main-card">
+                <div class="safe-card-row-top">
+                    <span class="safe-card-label">EMERGENCY FUND</span>
+                    <span class="safe-badge-protected">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                        Protected
+                    </span>
+                </div>
+                
+                <h1 class="safe-card-value">₹35,000</h1>
+                
+                <div class="safe-progress-text">
+                    <span class="safe-goal-text">Goal ₹60,000</span>
+                    <span class="safe-pct-text">58%</span>
+                </div>
+                
+                <div class="safe-progress-bar-container">
+                    <div class="safe-progress-bar-fill" style="width: 58%;"></div>
+                </div>
+            </div>
+
+            <!-- Two Column Grid for Coverage & Interest -->
+            <div class="safe-grid-cols">
+                <div class="safe-sub-card">
+                    <span class="safe-card-label">COVERAGE</span>
+                    <h3 class="safe-sub-card-value">3.2</h3>
+                    <p class="safe-sub-card-desc">months of expenses</p>
+                </div>
+                <div class="safe-sub-card">
+                    <span class="safe-card-label">INTEREST</span>
+                    <h3 class="safe-sub-card-value">4.5%</h3>
+                    <p class="safe-sub-card-desc highlight-interest">Auto-compounding p.a.</p>
+                </div>
+            </div>
+
+            <!-- Last Deposit Row -->
+            <div class="safe-row-card">
+                <div class="safe-row-left">
+                    <span class="safe-card-label">LAST DEPOSIT</span>
+                    <h4 class="safe-row-value">₹5,000 on May 28</h4>
+                </div>
+                <button class="safe-row-arrow-btn" aria-label="View transaction details">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="7" y1="17" x2="17" y2="7"></line>
+                        <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Add Funds Button -->
+            <button class="safe-btn-add-funds" id="btn-safe-add-funds">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+                Add Funds
+            </button>
+
+            <!-- Emergency Access Button -->
+            <button class="safe-btn-emergency-access" id="btn-safe-emergency-access">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path>
+                    <line x1="12" y1="9" x2="12" y2="13"></line>
+                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+                Emergency Access
+            </button>
+
+        </div>
+    </div>
+
+                <!-- VIEW 6: SMART SAVINGS GOALS -->
+                <div class="workspace-view" id="view-savings">
+                    <section class="dash-card-v2 full-width-card">
+                        <div class="card-header-with-actions">
+                            <div class="card-title-group">
+                                <span class="card-icon savings-color">🎯</span>
+                                <h2>Smart Savings Goals</h2>
+                            </div>
+                            <button class="btn-card-action" id="btn-add-savings-goal-v2">+ New Goal</button>
+                        </div>
+                        
+                        <!-- Inline goal form -->
+                        <form class="add-goal-form" id="add-goal-form-v2" style="display: none; max-width: 500px; margin: 0 auto 20px;">
+                            <input type="text" id="new-goal-name-v2" placeholder="Goal Name (e.g. 💻 Laptop)" required>
+                            <div class="dual-inputs">
+                                <input type="number" id="new-goal-target-v2" placeholder="Target (₹)" required>
+                                <input type="month" id="new-goal-date-v2" required>
+                            </div>
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-secondary btn-small" id="btn-cancel-goal-v2">Cancel</button>
+                                <button type="submit" class="btn btn-primary btn-small">Add</button>
+                            </div>
+                        </form>
+
+                        <div class="savings-goals-list" id="savings-goals-list-v2" style="max-width: 600px; margin: 0 auto; gap: 20px;">
+                            <!-- Goal 1 -->
+                            <div class="savings-goal-item" style="padding: 16px;">
+                                <div class="goal-meta" style="font-size: 0.95rem;">
+                                    <span class="goal-name">🏖️ Holiday Fund</span>
+                                    <span class="goal-numbers">₹62,000 / ₹1,00,000</span>
+                                </div>
+                                <div class="goal-progress-bar-bg" style="height: 8px; margin: 10px 0;">
+                                    <div class="goal-progress-bar-fill" style="width: 62%;"></div>
+                                </div>
+                                <div class="goal-footer" style="font-size: 0.8rem;">
+                                    <span>62% completed</span>
+                                    <span class="target-date">Dec 2026</span>
+                                </div>
+                            </div>
+                            <!-- Goal 2 -->
+                            <div class="savings-goal-item" style="padding: 16px;">
+                                <div class="goal-meta" style="font-size: 0.95rem;">
+                                    <span class="goal-name">🛡️ Emergency Fund</span>
+                                    <span class="goal-numbers">₹40,000 / ₹50,000</span>
+                                </div>
+                                <div class="goal-progress-bar-bg" style="height: 8px; margin: 10px 0;">
+                                    <div class="goal-progress-bar-fill" style="width: 80%;"></div>
+                                </div>
+                                <div class="goal-footer" style="font-size: 0.8rem;">
+                                    <span>80% completed</span>
+                                    <span class="target-date">Oct 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- VIEW 7: SETTINGS -->
+                <div class="workspace-view" id="view-settings">
+                    <section class="dash-card-v2 full-width-card" style="max-width: 600px; margin: 0 auto;">
+                        <div class="card-header-v2">
+                            <h3>Settings & Workspace Configuration</h3>
+                        </div>
+                        <div class="settings-content" style="margin-top: 20px; display: flex; flex-direction: column; gap: 20px;">
+                            <div class="settings-group" style="border-bottom: 1px solid var(--border-subtle); padding-bottom: 15px;">
+                                <h4 style="font-family: var(--font-heading); margin-bottom: 5px;">Profile Details</h4>
+                                <p style="font-size: 0.8rem; color: var(--text-secondary);">Email: <span id="settings-email">aheed@domain.com</span></p>
+                                <p style="font-size: 0.8rem; color: var(--text-secondary);">Subscription tier: Pro Plan (Free forever trials)</p>
+                            </div>
+                            
+                            <div class="settings-group" style="border-bottom: 1px solid var(--border-subtle); padding-bottom: 15px;">
+                                <h4 style="font-family: var(--font-heading); margin-bottom: 5px;">Dashboard Settings</h4>
+                                <p style="font-size: 0.8rem; color: var(--text-secondary);">Customize sidebar tabs by resetting and running the personalization wizard.</p>
+                            </div>
+
+                            <button class="btn btn-secondary" id="btn-logout-v2" style="background-color: rgba(239, 68, 68, 0.08); border-color: rgba(239, 68, 68, 0.2); color: #ef4444; width: auto; align-self: flex-start; padding: 10px 20px;">
+                                Reset & Log Out
+                            </button>
+                        </div>
+                    </section>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- MAIN APP CONTROLLER SCRIPT -->
+    <script src="index.js?v=3"></script>
+</body>
+</html>
